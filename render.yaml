@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: baloot-alsaaqa
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    envVars:
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: DATA_FILE
+        value: /tmp/data.txt
